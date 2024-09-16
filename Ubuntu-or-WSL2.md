@@ -47,7 +47,7 @@ tar xvzf kubecolor_0.4.0_linux_amd64.tar.gz kubecolor
 mv kubecolor $HOME/.local/bin
 ```
 
-Optionally, alias `kubectl` to `kubecolor`; see [below](#useful-bash-aliases) for more detail.
+Optionally, alias `kubectl` to `kubecolor`; see [below](#useful-bash-aliases-optional) for more detail.
 
 ## Kind
 
