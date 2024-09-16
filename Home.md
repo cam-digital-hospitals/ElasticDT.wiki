@@ -11,7 +11,7 @@
 
 Getting started
 * Installing Docker, Kubernetes, and Helm
-  * Ubuntu / WSL2
+  * [Ubuntu / WSL2](Ubuntu-or-WSL2)
   * Mac OS
 * Useful shell aliases
 * Creating a new cluster
