@@ -16,7 +16,7 @@
 * Installing Docker, Kubernetes, and Helm
   * [Ubuntu / WSL2](Ubuntu-or-WSL2)
   * Mac OS
-* Creating a new cluster
+* [Creating a new cluster](Creating-a-new-cluster)
 
 **Installed services**
 * Traefik
