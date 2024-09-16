@@ -9,14 +9,16 @@
 
 ## Contents
 
-Getting started
+> [!NOTE]
+> This project is under active development and this wiki may cover features that have not yet been pushed to the `main` branch.
+
+**Getting started**
 * Installing Docker, Kubernetes, and Helm
   * [Ubuntu / WSL2](Ubuntu-or-WSL2)
   * Mac OS
-* Useful shell aliases
 * Creating a new cluster
 
-Installed services
+**Installed services**
 * Traefik
 * Admin pod
 * Database servers
@@ -26,6 +28,7 @@ Installed services
 * Data Ingress and aggregation
   - Telegraf MQTT
 
-Developer
+**Developer**
 * Git best practices
 * Helm best practices
+* Recommended VSCode extensions and settings
