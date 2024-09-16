@@ -5,6 +5,7 @@ Getting started
   * [Ubuntu / WSL2](Ubuntu-or-WSL2)
   * Mac OS
 * [Creating a new cluster](Creating-a-new-cluster)
+* Installing a service
 
 Installed services
 * Traefik
